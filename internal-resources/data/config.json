@@ -20,16 +20,6 @@
       "logoUrl": "",
       "microlessons": [
         {
-          "friendlyName": "Setup",
-          "dirName": "setup",
-          "type": "Content",
-          "skill": "Use the reference alongside an existing app",
-          "learningObjective": "Use the reference alongside an existing app.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
           "friendlyName": "Find the Cause",
           "dirName": "concepts",
           "type": "Content",
@@ -40,7 +30,7 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Regular — After Fruits",
+          "friendlyName": "Common Errors",
           "dirName": "regular",
           "type": "Content",
           "skill": "Find a regular error or symptom",
@@ -219,16 +209,6 @@
       "logoUrl": "",
       "microlessons": [
         {
-          "friendlyName": "Setup",
-          "dirName": "setup",
-          "type": "Content",
-          "skill": "Use the reference alongside an existing app",
-          "learningObjective": "Use the reference alongside an existing app.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
           "friendlyName": "Find the Cause",
           "dirName": "concepts",
           "type": "Content",
@@ -239,7 +219,7 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Regular — After Fruits",
+          "friendlyName": "Common Errors",
           "dirName": "regular",
           "type": "Content",
           "skill": "Find a regular error or symptom",

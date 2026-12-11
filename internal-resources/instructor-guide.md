@@ -1,5 +1,16 @@
 # Instructor Guide
 
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Use the reference alongside an existing app",
+          "learningObjective": "Use the reference alongside an existing app.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+
 ## Purpose
 
 Give students a reference they can search while working on their own apps. The pages use short checks and fixes, not a sequence of debugging exercises. Students do not need to read every page before using the repo.
