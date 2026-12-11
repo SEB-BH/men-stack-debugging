@@ -3,8 +3,6 @@
   <span class="subhead">Saving and Responses</span>
 </h1>
 
-[Back to regular errors](../README.md) · [Home](../../README.md)
-
 Use this page when the correct route runs, but the request never finishes or the saved result looks wrong.
 
 | Find your problem | Go to |
@@ -98,5 +96,3 @@ console.log('Update route reached:', req.params.fruitId)
 For a PUT route, check both the ID and the submitted fruit fields. Do not use this logging approach for passwords.
 
 **Confirm:** Change a test fruit's name to something easy to identify, such as `Mango - updated`. Check the database first, then reopen Show.
-
-[Back to regular errors](../README.md)

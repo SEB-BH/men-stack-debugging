@@ -3,8 +3,6 @@
   <span class="subhead">MongoDB and Mongoose</span>
 </h1>
 
-[Back to regular errors](../README.md) · [Home](../../README.md)
-
 Read the first database error in the terminal. A server listening on port 3000 does not prove MongoDB connected.
 
 | Find your problem | Go to |
@@ -206,5 +204,3 @@ Mongoose normally ignores fields that are not in the schema. Add the intended pr
 Adding a schema field does not fill in stored values for old documents. Edit an older fruit and save a description.
 
 **Confirm:** Create a new fruit with a description. Inspect the database, then edit and reopen that fruit. Repeat with one older fruit.
-
-[Back to regular errors](../README.md)

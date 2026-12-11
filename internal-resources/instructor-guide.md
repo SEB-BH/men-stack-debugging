@@ -21,6 +21,17 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
 
+                {
+          "friendlyName": "Fruits Route Checklist",
+          "dirName": "route-checklist",
+          "type": "Content",
+          "skill": "Check routes, forms and view data",
+          "learningObjective": "Check routes, forms and view data.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+
         {
           "friendlyName": "Advanced — After Open House",
           "dirName": "advanced",
@@ -77,6 +88,16 @@
           "type": "Content",
           "skill": "Identify and fix errors and validation problems",
           "learningObjective": "Identify and fix errors and validation problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+                {
+          "friendlyName": "Ask for Help",
+          "dirName": "asking-for-help",
+          "type": "Content",
+          "skill": "Share a focused debugging report",
+          "learningObjective": "Share a focused debugging report.",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 0

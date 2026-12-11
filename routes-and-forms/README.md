@@ -3,10 +3,6 @@
   <span class="subhead">Routes and Forms</span>
 </h1>
 
-[Back to regular errors](../README.md) · [Home](../../README.md)
-
-Compare the request method, URL and form field names before changing the database code.
-
 | Find your problem | Go to |
 | --- | --- |
 | `Cannot GET /...` or `Cannot POST /...` | [R06](#r06) |
@@ -23,26 +19,23 @@ Compare the request method, URL and form field names before changing the databas
 
 ## R06 — `Cannot GET /...` or `Cannot POST /...`
 
-**What it means:** The server received the request, but no matching route sent a response.
+![cannot-get](./assets/cannot-get.png)
+![cannot-post](./assets/cannot-post.png)
 
-**Fix:** Match both the **method** and the **path**:
+| | Details |
+| --- | --- |
+| **What it means** | The server received the request, but no matching route sent a response. |
+| **Fix 1** | In `server.js` check for `/` at the beginning of the route. |
+| **Fix 2** | In `server.js` check for plural `fruits`, and whether you saved the route. |
+| **Fix 3** | Match both the **method** and the **path** in your `<a href>` tags and `<form action="">` to the correct path in your route in `server.js` (see table below) |
 
-| Browser action | Request | Matching route |
+
+| Request | Matching route | Matching HTML |
 | --- | --- | --- |
-| Open the New page | `GET /fruits/new` | `app.get('/fruits/new', ...)` |
-| Submit the New form | `POST /fruits` | `app.post('/fruits', ...)` |
-
-```html
-<form action="/fruits" method="POST">
-  <label for="name">Fruit name:</label>
-  <input type="text" id="name" name="name">
-  <button type="submit">Add Fruit</button>
-</form>
-```
+| `GET /fruits/new` | `app.get('/fruits/new', ...)` | `<a href="/fruits/new">Add a Fruit</a>` |
+| `POST /fruits` | `app.post('/fruits', ...)` | `<form action="/fruits" method="POST">` |
 
 Typing a URL into the address bar sends **GET**. It cannot test a POST route.
-
-Check the leading `/`, plural `fruits`, and whether you saved the route. For Update and Delete, see [R11](#r11).
 
 **Confirm:** Add `console.log('Create route reached')` inside the intended route. Submit the form and check the terminal.
 
@@ -52,25 +45,18 @@ Check the leading `/`, plural `fruits`, and whether you saved the route. For Upd
 
 ## R07 — `req.body` is undefined or empty
 
-**Likely cause:** The form parser is missing, appears below the route, or the form is sending GET.
+![undefined](./assets/undefined.png)
+![undefined](./assets/undefined-req-body.png)
 
-**Fix:** Put the parser **before** your routes:
 
-```js
-app.use(express.urlencoded({ extended: false }))
-```
+| | Details |
+| --- | --- |
+| **Likely cause:** | The form parser is missing, appears below the route, or the form is sending GET. |
+| **Fix 1** | Check that the form uses `method="POST"`.|
+| **Fix 2** | Put the parser **before** your routes `app.use(express.urlencoded({ extended: false }))` |
 
-Check that the form uses `method="POST"`. Add this temporary log inside the receiving route:
-
-```js
-console.log('Submitted form:', req.body)
-```
 
 If the body is an object but one field is missing, use [R08](#r08). If all fields are missing, check their `name` attributes too.
-
-`express.urlencoded()` handles our normal HTML forms. `express.json()` alone does not parse them.
-
-**Confirm:** Submit a fruit form. The terminal should show its field names and values.
 
 ---
 
@@ -78,24 +64,14 @@ If the body is an object but one field is missing, use [R08](#r08). If all field
 
 ## R08 — One form field is missing or undefined
 
-**Likely cause:** Its `name` is missing or different from the property your route reads.
+![missing-info](./assets/missing-info.png)
+![empty-req-body](./assets/empty-req-body.png)
 
-**Fix:** Match these names exactly:
-
-```html
-<label for="name">Fruit name:</label>
-<input type="text" id="name" name="name">
-```
-
-```js
-console.log(req.body.name)
-```
-
-`id` connects the label to the input. **`name` becomes the key in `req.body`.**
-
-Also check that the input is inside the submitted form and is not `disabled`. Disabled inputs are not submitted. An unchecked checkbox is normally omitted too; see [R12](#r12).
-
-**Confirm:** Enter `Mango`, submit, and check that `req.body.name` is `Mango`.
+| | Details |
+| --- | --- |
+| **Likely cause:** | Its `name` is missing or different from the property your route reads. |
+| **Fix 1** | Check that you are using a name attribute `<input type="url" name="image">`|
+| **Fix 2** | Check that your name attribute is spelled the same as your model `image: String,`|
 
 ---
 
@@ -103,26 +79,16 @@ Also check that the input is inside the submitted form and is not `disabled`. Di
 
 ## R09 — `req.params.fruitId` is undefined
 
-**Likely cause:** The route parameter and the property name do not match.
-
-**Fix:** Use the same name in both places:
+| | Details |
+| --- | --- |
+| **Likely cause:** | The route parameter and the property name do not match. |
+| **Fix** | Make sure you are spelling your variable the same inside the route `/fruits/:fruitId` and inside your function|
 
 ```js
 app.get('/fruits/:fruitId', (req, res) => {
   console.log(req.params.fruitId)
-  res.send(req.params.fruitId)
 })
 ```
-
-This is a **temporary replacement** for the Show route. Do not add a second Show route below the first one.
-
-| Value | Read it from |
-| --- | --- |
-| ID in `/fruits/:fruitId` | `req.params.fruitId` |
-| Search text in `/fruits?search=mango` | `req.query.search` |
-| Submitted input named `name` | `req.body.name` |
-
-**Confirm:** Click a fruit's Show link. The displayed ID should match the URL. Restore the database version of the route afterward.
 
 ---
 
@@ -130,24 +96,12 @@ This is a **temporary replacement** for the Show route. Do not add a second Show
 
 ## R10 — `Cast to ObjectId failed` with the value `new`
 
-**Likely cause:** Express reached `/fruits/:fruitId` before `/fruits/new`. It treated `new` as an ID.
+![cast-to-object](./assets/cast-to-object.png)
 
-**Fix:** Put the New route **above** the Show route:
-
-```js
-app.get('/fruits/new', (req, res) => {
-  res.render('fruits/new.ejs')
-})
-
-app.get('/fruits/:fruitId', async (req, res) => {
-  const fruit = await Fruit.findById(req.params.fruitId)
-  res.render('fruits/show.ejs', { fruit: fruit })
-})
-```
-
-These are the two existing routes, in the correct order. Replace or move them; do not duplicate them.
-
-**Confirm:** `/fruits/new` opens the form. A fruit's Show link still opens that fruit. Other invalid IDs are covered in [R22](../mongodb-and-mongoose/README.md#r22).
+| | Details |
+| --- | --- |
+| **Likely cause:** | Express reached `/fruits/:fruitId` before `/fruits/new`. It treated `new` as an ID.|
+| **Fix** | Put the New route **above** the Show route|
 
 ---
 
@@ -218,5 +172,3 @@ On the Edit page, output the `checked` attribute only when the value is true:
 `checked="false"` still means checked because the attribute is present.
 
 **Confirm:** Save a checked fruit. Edit it, uncheck it, and save again. Reopen Edit and check the stored value.
-
-[Back to regular errors](../README.md)

@@ -4,8 +4,6 @@
 </h1>
 
 
-[Regular errors](../README.md) · [Home](../../README.md)
-
 Compare your app with one row at a time. `:fruitId` means a real document ID in the browser URL.
 
 | Purpose | Express route | Browser trigger | Database operation | Response |
