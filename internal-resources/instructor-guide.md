@@ -10,6 +10,77 @@
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 0
         },
+                {
+          "friendlyName": "Common Errors",
+          "dirName": "regular",
+          "type": "Content",
+          "skill": "Find a regular error or symptom",
+          "learningObjective": "Find a regular error or symptom.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+
+        {
+          "friendlyName": "Advanced — After Open House",
+          "dirName": "advanced",
+          "type": "Content",
+          "skill": "Find advanced debugging help",
+          "learningObjective": "Find advanced debugging help.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Routers and Middleware",
+          "dirName": "routers-and-middleware",
+          "type": "Content",
+          "skill": "Identify and fix routers and middleware problems",
+          "learningObjective": "Identify and fix routers and middleware problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Sessions and Sign In",
+          "dirName": "sessions-and-sign-in",
+          "type": "Content",
+          "skill": "Identify and fix sessions and sign in problems",
+          "learningObjective": "Identify and fix sessions and sign in problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "References and Ownership",
+          "dirName": "references-and-ownership",
+          "type": "Content",
+          "skill": "Identify and fix references and ownership problems",
+          "learningObjective": "Identify and fix references and ownership problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Favorites and Related Data",
+          "dirName": "favorites-and-related-data",
+          "type": "Content",
+          "skill": "Identify and fix favorites and related data problems",
+          "learningObjective": "Identify and fix favorites and related data problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Errors and Validation",
+          "dirName": "errors-and-validation",
+          "type": "Content",
+          "skill": "Identify and fix errors and validation problems",
+          "learningObjective": "Identify and fix errors and validation problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
 
 ## Purpose
 

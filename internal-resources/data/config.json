@@ -30,18 +30,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Common Errors",
-          "dirName": "regular",
-          "type": "Content",
-          "skill": "Find a regular error or symptom",
-          "learningObjective": "Find a regular error or symptom.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
           "friendlyName": "Starting the Server",
-          "dirName": "regular/starting-the-server",
+          "dirName": "starting-the-server",
           "type": "Content",
           "skill": "Identify and fix starting the server problems",
           "learningObjective": "Identify and fix starting the server problems.",
@@ -51,7 +41,7 @@
         },
         {
           "friendlyName": "Routes and Forms",
-          "dirName": "regular/routes-and-forms",
+          "dirName": "routes-and-forms",
           "type": "Content",
           "skill": "Identify and fix routes and forms problems",
           "learningObjective": "Identify and fix routes and forms problems.",
@@ -61,7 +51,7 @@
         },
         {
           "friendlyName": "Views and Static Files",
-          "dirName": "regular/views-and-static-files",
+          "dirName": "views-and-static-files",
           "type": "Content",
           "skill": "Identify and fix views and static files problems",
           "learningObjective": "Identify and fix views and static files problems.",
@@ -71,7 +61,7 @@
         },
         {
           "friendlyName": "MongoDB and Mongoose",
-          "dirName": "regular/mongodb-and-mongoose",
+          "dirName": "mongodb-and-mongoose",
           "type": "Content",
           "skill": "Identify and fix mongodb and mongoose problems",
           "learningObjective": "Identify and fix mongodb and mongoose problems.",
@@ -81,7 +71,7 @@
         },
         {
           "friendlyName": "Saving and Responses",
-          "dirName": "regular/saving-and-responses",
+          "dirName": "saving-and-responses",
           "type": "Content",
           "skill": "Identify and fix saving and responses problems",
           "learningObjective": "Identify and fix saving and responses problems.",
@@ -91,70 +81,10 @@
         },
         {
           "friendlyName": "Fruits Route Checklist",
-          "dirName": "regular/route-checklist",
+          "dirName": "route-checklist",
           "type": "Content",
           "skill": "Check routes, forms and view data",
           "learningObjective": "Check routes, forms and view data.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Advanced — After Open House",
-          "dirName": "advanced",
-          "type": "Content",
-          "skill": "Find advanced debugging help",
-          "learningObjective": "Find advanced debugging help.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Routers and Middleware",
-          "dirName": "advanced/routers-and-middleware",
-          "type": "Content",
-          "skill": "Identify and fix routers and middleware problems",
-          "learningObjective": "Identify and fix routers and middleware problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Sessions and Sign In",
-          "dirName": "advanced/sessions-and-sign-in",
-          "type": "Content",
-          "skill": "Identify and fix sessions and sign in problems",
-          "learningObjective": "Identify and fix sessions and sign in problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "References and Ownership",
-          "dirName": "advanced/references-and-ownership",
-          "type": "Content",
-          "skill": "Identify and fix references and ownership problems",
-          "learningObjective": "Identify and fix references and ownership problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Favorites and Related Data",
-          "dirName": "advanced/favorites-and-related-data",
-          "type": "Content",
-          "skill": "Identify and fix favorites and related data problems",
-          "learningObjective": "Identify and fix favorites and related data problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Errors and Validation",
-          "dirName": "advanced/errors-and-validation",
-          "type": "Content",
-          "skill": "Identify and fix errors and validation problems",
-          "learningObjective": "Identify and fix errors and validation problems.",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 0
@@ -219,18 +149,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Common Errors",
-          "dirName": "regular",
-          "type": "Content",
-          "skill": "Find a regular error or symptom",
-          "learningObjective": "Find a regular error or symptom.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
           "friendlyName": "Starting the Server",
-          "dirName": "regular/starting-the-server",
+          "dirName": "starting-the-server",
           "type": "Content",
           "skill": "Identify and fix starting the server problems",
           "learningObjective": "Identify and fix starting the server problems.",
@@ -240,7 +160,7 @@
         },
         {
           "friendlyName": "Routes and Forms",
-          "dirName": "regular/routes-and-forms",
+          "dirName": "routes-and-forms",
           "type": "Content",
           "skill": "Identify and fix routes and forms problems",
           "learningObjective": "Identify and fix routes and forms problems.",
@@ -250,7 +170,7 @@
         },
         {
           "friendlyName": "Views and Static Files",
-          "dirName": "regular/views-and-static-files",
+          "dirName": "views-and-static-files",
           "type": "Content",
           "skill": "Identify and fix views and static files problems",
           "learningObjective": "Identify and fix views and static files problems.",
@@ -260,7 +180,7 @@
         },
         {
           "friendlyName": "MongoDB and Mongoose",
-          "dirName": "regular/mongodb-and-mongoose",
+          "dirName": "mongodb-and-mongoose",
           "type": "Content",
           "skill": "Identify and fix mongodb and mongoose problems",
           "learningObjective": "Identify and fix mongodb and mongoose problems.",
@@ -270,7 +190,7 @@
         },
         {
           "friendlyName": "Saving and Responses",
-          "dirName": "regular/saving-and-responses",
+          "dirName": "saving-and-responses",
           "type": "Content",
           "skill": "Identify and fix saving and responses problems",
           "learningObjective": "Identify and fix saving and responses problems.",
@@ -280,70 +200,10 @@
         },
         {
           "friendlyName": "Fruits Route Checklist",
-          "dirName": "regular/route-checklist",
+          "dirName": "route-checklist",
           "type": "Content",
           "skill": "Check routes, forms and view data",
           "learningObjective": "Check routes, forms and view data.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Advanced — After Open House",
-          "dirName": "advanced",
-          "type": "Content",
-          "skill": "Find advanced debugging help",
-          "learningObjective": "Find advanced debugging help.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Routers and Middleware",
-          "dirName": "advanced/routers-and-middleware",
-          "type": "Content",
-          "skill": "Identify and fix routers and middleware problems",
-          "learningObjective": "Identify and fix routers and middleware problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Sessions and Sign In",
-          "dirName": "advanced/sessions-and-sign-in",
-          "type": "Content",
-          "skill": "Identify and fix sessions and sign in problems",
-          "learningObjective": "Identify and fix sessions and sign in problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "References and Ownership",
-          "dirName": "advanced/references-and-ownership",
-          "type": "Content",
-          "skill": "Identify and fix references and ownership problems",
-          "learningObjective": "Identify and fix references and ownership problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Favorites and Related Data",
-          "dirName": "advanced/favorites-and-related-data",
-          "type": "Content",
-          "skill": "Identify and fix favorites and related data problems",
-          "learningObjective": "Identify and fix favorites and related data problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Errors and Validation",
-          "dirName": "advanced/errors-and-validation",
-          "type": "Content",
-          "skill": "Identify and fix errors and validation problems",
-          "learningObjective": "Identify and fix errors and validation problems.",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 0
