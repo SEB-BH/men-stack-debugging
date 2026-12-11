@@ -3,7 +3,6 @@
   <span class="subhead">Starting the Server</span>
 </h1>
 
-[Back to regular errors](../README.md) · [Home](../../README.md)
 
 Use this page when the app will not start, or the browser cannot reach it.
 
@@ -23,9 +22,11 @@ Use this page when the app will not start, or the browser cannot reach it.
 
 ![cannot-find-express](./assets/cannot-find-module-express.png)
 
-**What it means:** Node cannot find a package or local file. You may also be in the wrong folder.
+| | Details |
+| --- | --- |
+| **What it means** | Node cannot find the Express package in your project. |
+| **Fix** | In your app's folder, run `npm install express`. |
 
-**Fix:**  Run `npm install express`
 
 Check your `package.json` to confirm the package was installed:
 
@@ -44,9 +45,10 @@ Check your `package.json` to confirm the package was installed:
 
 ![cannot-find-morgan](./assets/cannot-find-module-morgan.png)
 
-**What it means:** Node cannot find a package or local file. You may also be in the wrong folder.
-
-**Fix:**  Run `npm install morgan`
+| | Details |
+| --- | --- |
+| **What it means** | Node cannot find Morgan, or you are running npm in the wrong folder. |
+| **Fix** | Open the app folder containing `package.json`, then run `npm install morgan`. |
 
 Check your `package.json` to confirm the package was installed:
 
@@ -65,9 +67,15 @@ Check your `package.json` to confirm the package was installed:
 
 ![clean-exit](./assets/clean-exit.png)
 
-**What it means:** Another process is already using your app's port.
+| Message | What it means | Fix |
+| --- | --- | --- |
+| `clean exit` | Your program finished without reporting an error. | Check your open terminal tabs. Stop the previous server with **Ctrl+C**.  You can also use this command to close previous labs/lectures running on port 3000: `npx kill-port 3000`. If the server should still be running, check that `app.listen()` is present. |
+| `EADDRINUSE: address already in use` | Another process is using your app's port. | Stop the previous server with **Ctrl+C**, or use `npx kill-port 3000` to stop the process using port 3000. To run both apps, give one a different port. |
 
-**Fix:** Check your open terminal tabs. Stop the previous server with **Ctrl+C**.  You can also use this command to close previous labs/lectures running on port 3000: `npx kill-port 3000`
+
+<!-- **What it means:** Another process is already using your app's port.
+
+**Fix:** Check your open terminal tabs. Stop the previous server with **Ctrl+C**.  You can also use this command to close previous labs/lectures running on port 3000: `npx kill-port 3000` -->
 
 If you need both apps running, change one app's port:
 
