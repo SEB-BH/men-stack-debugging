@@ -19,43 +19,49 @@ Use this page when the app will not start, or the browser cannot reach it.
 
 <a id="r01"></a>
 
-## R01 — `Cannot find module 'express'`
+# R01 — `Cannot find module 'express'`
 
 ![cannot-find-express](./assets/cannot-find-module-express.png)
 
 **What it means:** Node cannot find a package or local file. You may also be in the wrong folder.
 
-| Missing item | Fix |
-| --- | --- |
-| `express`, which is not listed yet | Run `npm install express` |
+**Fix:**  Run `npm install express`
 
 Check your `package.json` to confirm the package was installed:
 
-![package-json](./assets/package-json.png)
+```json
+  "dependencies": {
+    "express": "^5.3.0",
+    "morgan": "^1.12.1"
+  }
+```
 
 ---
 
 <a id="r02"></a>
 
-— `Cannot find module 'morgan'` or npm cannot find `package.json`
+# R02 — `Cannot find module 'morgan'` or npm cannot find `package.json`
 
 ![cannot-find-morgan](./assets/cannot-find-module-morgan.png)
 
 **What it means:** Node cannot find a package or local file. You may also be in the wrong folder.
 
-| Missing item | Fix |
-| --- | --- |
-| `morgan`, which is not listed yet | Run `npm install morgan` |
+**Fix:**  Run `npm install morgan`
 
 Check your `package.json` to confirm the package was installed:
 
-![package-json](./assets/package-json.png)
+```json
+  "dependencies": {
+    "express": "^5.3.0",
+    "morgan": "^1.12.1"
+  }
+```
 
 ---
 
 <a id="r03"></a>
 
-## R03 — `clean exit` or `EADDRINUSE: address already in use`
+# R03 — `clean exit` or `EADDRINUSE: address already in use`
 
 ![clean-exit](./assets/clean-exit.png)
 
@@ -77,7 +83,7 @@ Open the matching address: `http://localhost:3001` in this example.
 
 <a id="r04"></a>
 
-## R04 — `SyntaxError`, `ReferenceError` or `app crashed`
+# R04 — `SyntaxError`, `ReferenceError` or `app crashed`
 
 ![syntax-error](./assets/syntax-error.png)
 
@@ -85,13 +91,11 @@ Open the matching address: `http://localhost:3001` in this example.
 
 | Message | First check |
 | --- | --- |
-| `Unexpected token` | A missing comma, quote, parenthesis or brace; also check the line above |
-| `Unexpected end of input` | A closing brace or parenthesis is missing |
+| `Unexpected token` | A missing comma, quote, or bracket; also check the line above |
+| `Unexpected end of input` | A closing bracket is missing |
 | `Fruit is not defined` | Import the model before the routes that use it |
 | `Cannot access ... before initialization` | A `const` or `let` is used before it is declared |
 | `Identifier ... has already been declared` | The same `const` was used twice |
-
-**Fix:** Read the first error and the first file location that belongs to your app. Match the variable's spelling and capital letters.
 
 <!-- ---
 
