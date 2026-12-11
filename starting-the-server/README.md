@@ -25,17 +25,17 @@ Use this page when the app will not start, or the browser cannot reach it.
 | | Details |
 | --- | --- |
 | **What it means** | Node cannot find the Express package in your project. |
-| **Fix** | In your app's folder, run `npm install express`. |
+| **Fix** | Run `npm install express`. |
 
 
-Check your `package.json` to confirm the package was installed:
+<!-- Check your `package.json` to confirm the package was installed:
 
 ```json
   "dependencies": {
     "express": "^5.3.0",
     "morgan": "^1.12.1"
   }
-```
+``` -->
 
 ---
 
@@ -48,16 +48,16 @@ Check your `package.json` to confirm the package was installed:
 | | Details |
 | --- | --- |
 | **What it means** | Node cannot find Morgan, or you are running npm in the wrong folder. |
-| **Fix** | Open the app folder containing `package.json`, then run `npm install morgan`. |
+| **Fix** | Run `npm install morgan`. |
 
-Check your `package.json` to confirm the package was installed:
+<!-- Check your `package.json` to confirm the package was installed:
 
 ```json
   "dependencies": {
     "express": "^5.3.0",
     "morgan": "^1.12.1"
   }
-```
+``` -->
 
 ---
 
@@ -69,7 +69,7 @@ Check your `package.json` to confirm the package was installed:
 
 | Message | What it means | Fix |
 | --- | --- | --- |
-| `clean exit` | Your program finished without reporting an error. | Check your open terminal tabs. Stop the previous server with **Ctrl+C**.  You can also use this command to close previous labs/lectures running on port 3000: `npx kill-port 3000`. If the server should still be running, check that `app.listen()` is present. |
+| `clean exit` | Your program finished without reporting an error. | Check your open terminal tabs. Stop the previous server with **Ctrl+C**.  You can also use this command to close previous labs/lectures running on port 3000: `npx kill-port 3000`.|
 | `EADDRINUSE: address already in use` | Another process is using your app's port. | Stop the previous server with **Ctrl+C**, or use `npx kill-port 3000` to stop the process using port 3000. To run both apps, give one a different port. |
 
 
