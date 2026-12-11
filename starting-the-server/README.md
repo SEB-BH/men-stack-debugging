@@ -9,81 +9,59 @@ Use this page when the app will not start, or the browser cannot reach it.
 
 | Find your problem | Go to |
 | --- | --- |
-| `Cannot find module` or npm cannot find `package.json` | [R01](#r01) |
-| `nodemon: command not found` | [R02](#r02) |
-| `EADDRINUSE: address already in use` | [R03](#r03) |
+| `Cannot find module 'express'`| [R01](#r01) |
+| `Cannot find module 'morgan'` | [R02](#r02) |
+| `clean exit` or `EADDRINUSE: address already in use` | [R03](#r03) |
 | `SyntaxError`, `ReferenceError` or `app crashed` | [R04](#r04) |
-| `require is not defined in ES module scope` | [R05](#r05) |
 
+<!-- | `require is not defined in ES module scope` | [R05](#r05) | -->
 ---
 
 <a id="r01"></a>
 
-## R01 — `Cannot find module` or npm cannot find `package.json`
+## R01 — `Cannot find module 'express'`
+
+![cannot-find-express](./assets/cannot-find-module-express.png)
 
 **What it means:** Node cannot find a package or local file. You may also be in the wrong folder.
 
-**Check and fix:** Run these commands in Git Bash or the macOS terminal:
-
-```bash
-pwd
-ls
-```
-
-You should see your app's `server.js` and `package.json`. If you see a folder containing them, use `cd` to enter it.
-
 | Missing item | Fix |
 | --- | --- |
-| A package already listed in `package.json` | Run `npm install` |
 | `express`, which is not listed yet | Run `npm install express` |
-| `./models/fruit.js` | Check the path, spelling and capital letters |
-| `server.js` | Check the filename and current folder |
 
-Local files need `./` or `../`. Packages do not:
+Check your `package.json` to confirm the package was installed:
 
-```js
-const express = require('express')
-const Fruit = require('./models/fruit.js')
-```
-
-**Confirm:** Run `npx nodemon server.js`. The missing-module error should be gone.
+![package-json](./assets/package-json.png)
 
 ---
 
 <a id="r02"></a>
 
-## R02 — `nodemon: command not found`
+— `Cannot find module 'morgan'` or npm cannot find `package.json`
 
-**What it means:** Your terminal cannot find a global nodemon command.
+![cannot-find-morgan](./assets/cannot-find-module-morgan.png)
 
-**Fix:** Install nodemon in your app, then run it through `npx`:
+**What it means:** Node cannot find a package or local file. You may also be in the wrong folder.
 
-```bash
-npm install --save-dev nodemon
-npx nodemon server.js
-```
+| Missing item | Fix |
+| --- | --- |
+| `morgan`, which is not listed yet | Run `npm install morgan` |
 
-Run these commands in your **app folder**, not in this reference repo.
+Check your `package.json` to confirm the package was installed:
 
-If the terminal also cannot find `node` or `npm`, check the Node installation from setup and reopen the terminal.
-
-**Confirm:** Save a change to `server.js`. Nodemon should restart the app.
+![package-json](./assets/package-json.png)
 
 ---
 
 <a id="r03"></a>
 
-## R03 — `EADDRINUSE: address already in use`
+## R03 — `clean exit` or `EADDRINUSE: address already in use`
+
+![clean-exit](./assets/clean-exit.png)
 
 **What it means:** Another process is already using your app's port.
 
-**Fix:** Check your open terminal tabs. Stop the previous server with **Ctrl+C**, then start the app once:
-
-```bash
-npx nodemon server.js
-```
-
-Also search `server.js` for `app.listen`. Your app should only start listening once.
+**Fix:** Check your open terminal tabs. Stop the previous server with **Ctrl+C**.  You can also use this command to close previous labs/lectures running on port 3000: `npx kill-port 3000`
 
 If you need both apps running, change one app's port:
 
@@ -93,13 +71,15 @@ app.listen(3001, () => {
 })
 ```
 
-**Confirm:** Open the matching address: `http://localhost:3001` in this example.
+Open the matching address: `http://localhost:3001` in this example.
 
 ---
 
 <a id="r04"></a>
 
 ## R04 — `SyntaxError`, `ReferenceError` or `app crashed`
+
+![syntax-error](./assets/syntax-error.png)
 
 **What it means:** `app crashed` is the result. Read the error **above it** to find the cause.
 
@@ -109,17 +89,11 @@ app.listen(3001, () => {
 | `Unexpected end of input` | A closing brace or parenthesis is missing |
 | `Fruit is not defined` | Import the model before the routes that use it |
 | `Cannot access ... before initialization` | A `const` or `let` is used before it is declared |
-| `Identifier ... has already been declared` | The same `const` was pasted into the same scope twice |
+| `Identifier ... has already been declared` | The same `const` was used twice |
 
 **Fix:** Read the first error and the first file location that belongs to your app. Match the variable's spelling and capital letters.
 
-```js
-const Fruit = require('./models/fruit.js')
-```
-
-**Confirm:** Save the file. Wait for nodemon to restart successfully before refreshing the browser.
-
----
+<!-- ---
 
 <a id="r05"></a>
 
@@ -133,4 +107,4 @@ Also use the filename `server.js`, not `server.mjs`.
 
 **Confirm:** Restart with `npx nodemon server.js`. Your existing `require()` lines should run.
 
-[Back to regular errors](../README.md)
+[Back to regular errors](../README.md) -->
