@@ -3,8 +3,6 @@
   <span class="subhead">Views and Static Files</span>
 </h1>
 
-[Back to regular errors](../README.md) · [Home](../../README.md)
-
 Use this page when a route runs, but the page, values, stylesheet or image look wrong.
 
 | Find your problem | Go to |
@@ -180,5 +178,3 @@ Use the description example only if you added that schema field. Avoid extra spa
 Also check that the Edit route passes the correct `fruit`, and that the form submits to `/fruits/<%= fruit._id %>?_method=PUT`.
 
 **Confirm:** Edit a test fruit's text, save it, and reopen Edit. The new text should be present.
-
-[Back to regular errors](../README.md)
