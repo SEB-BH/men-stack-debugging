@@ -1,0 +1,415 @@
+{
+  "org": {
+    "friendlyName": "Modular Curriculum All Courses",
+    "name": "modular-curriculum-all-courses"
+  },
+  "repo": {
+    "friendlyName": "MEN Stack Debugging",
+    "name": "men-stack-debugging",
+    "type": "Lesson",
+    "about": "A searchable reference for common MEN stack errors after Fruits and Open House.",
+    "starterCode": "",
+    "solutionCode": "",
+    "deployedSite": ""
+  },
+  "courses": [
+    {
+      "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Use the reference alongside an existing app",
+          "learningObjective": "Use the reference alongside an existing app.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Find the Cause",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Read errors and locate their source",
+          "learningObjective": "Read errors and locate their source.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Regular — After Fruits",
+          "dirName": "regular",
+          "type": "Content",
+          "skill": "Find a regular error or symptom",
+          "learningObjective": "Find a regular error or symptom.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Starting the Server",
+          "dirName": "regular/starting-the-server",
+          "type": "Content",
+          "skill": "Identify and fix starting the server problems",
+          "learningObjective": "Identify and fix starting the server problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Routes and Forms",
+          "dirName": "regular/routes-and-forms",
+          "type": "Content",
+          "skill": "Identify and fix routes and forms problems",
+          "learningObjective": "Identify and fix routes and forms problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Views and Static Files",
+          "dirName": "regular/views-and-static-files",
+          "type": "Content",
+          "skill": "Identify and fix views and static files problems",
+          "learningObjective": "Identify and fix views and static files problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "MongoDB and Mongoose",
+          "dirName": "regular/mongodb-and-mongoose",
+          "type": "Content",
+          "skill": "Identify and fix mongodb and mongoose problems",
+          "learningObjective": "Identify and fix mongodb and mongoose problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Saving and Responses",
+          "dirName": "regular/saving-and-responses",
+          "type": "Content",
+          "skill": "Identify and fix saving and responses problems",
+          "learningObjective": "Identify and fix saving and responses problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Fruits Route Checklist",
+          "dirName": "regular/route-checklist",
+          "type": "Content",
+          "skill": "Check routes, forms and view data",
+          "learningObjective": "Check routes, forms and view data.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Advanced — After Open House",
+          "dirName": "advanced",
+          "type": "Content",
+          "skill": "Find advanced debugging help",
+          "learningObjective": "Find advanced debugging help.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Routers and Middleware",
+          "dirName": "advanced/routers-and-middleware",
+          "type": "Content",
+          "skill": "Identify and fix routers and middleware problems",
+          "learningObjective": "Identify and fix routers and middleware problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Sessions and Sign In",
+          "dirName": "advanced/sessions-and-sign-in",
+          "type": "Content",
+          "skill": "Identify and fix sessions and sign in problems",
+          "learningObjective": "Identify and fix sessions and sign in problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "References and Ownership",
+          "dirName": "advanced/references-and-ownership",
+          "type": "Content",
+          "skill": "Identify and fix references and ownership problems",
+          "learningObjective": "Identify and fix references and ownership problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Favorites and Related Data",
+          "dirName": "advanced/favorites-and-related-data",
+          "type": "Content",
+          "skill": "Identify and fix favorites and related data problems",
+          "learningObjective": "Identify and fix favorites and related data problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Errors and Validation",
+          "dirName": "advanced/errors-and-validation",
+          "type": "Content",
+          "skill": "Identify and fix errors and validation problems",
+          "learningObjective": "Identify and fix errors and validation problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Ask for Help",
+          "dirName": "asking-for-help",
+          "type": "Content",
+          "skill": "Share a focused debugging report",
+          "learningObjective": "Share a focused debugging report.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "References",
+          "dirName": "references",
+          "type": "Content",
+          "skill": "Find official documentation",
+          "learningObjective": "Find official documentation.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "seb",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Use the reference alongside an existing app",
+          "learningObjective": "Use the reference alongside an existing app.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Find the Cause",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Read errors and locate their source",
+          "learningObjective": "Read errors and locate their source.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Regular — After Fruits",
+          "dirName": "regular",
+          "type": "Content",
+          "skill": "Find a regular error or symptom",
+          "learningObjective": "Find a regular error or symptom.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Starting the Server",
+          "dirName": "regular/starting-the-server",
+          "type": "Content",
+          "skill": "Identify and fix starting the server problems",
+          "learningObjective": "Identify and fix starting the server problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Routes and Forms",
+          "dirName": "regular/routes-and-forms",
+          "type": "Content",
+          "skill": "Identify and fix routes and forms problems",
+          "learningObjective": "Identify and fix routes and forms problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Views and Static Files",
+          "dirName": "regular/views-and-static-files",
+          "type": "Content",
+          "skill": "Identify and fix views and static files problems",
+          "learningObjective": "Identify and fix views and static files problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "MongoDB and Mongoose",
+          "dirName": "regular/mongodb-and-mongoose",
+          "type": "Content",
+          "skill": "Identify and fix mongodb and mongoose problems",
+          "learningObjective": "Identify and fix mongodb and mongoose problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Saving and Responses",
+          "dirName": "regular/saving-and-responses",
+          "type": "Content",
+          "skill": "Identify and fix saving and responses problems",
+          "learningObjective": "Identify and fix saving and responses problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Fruits Route Checklist",
+          "dirName": "regular/route-checklist",
+          "type": "Content",
+          "skill": "Check routes, forms and view data",
+          "learningObjective": "Check routes, forms and view data.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Advanced — After Open House",
+          "dirName": "advanced",
+          "type": "Content",
+          "skill": "Find advanced debugging help",
+          "learningObjective": "Find advanced debugging help.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Routers and Middleware",
+          "dirName": "advanced/routers-and-middleware",
+          "type": "Content",
+          "skill": "Identify and fix routers and middleware problems",
+          "learningObjective": "Identify and fix routers and middleware problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Sessions and Sign In",
+          "dirName": "advanced/sessions-and-sign-in",
+          "type": "Content",
+          "skill": "Identify and fix sessions and sign in problems",
+          "learningObjective": "Identify and fix sessions and sign in problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "References and Ownership",
+          "dirName": "advanced/references-and-ownership",
+          "type": "Content",
+          "skill": "Identify and fix references and ownership problems",
+          "learningObjective": "Identify and fix references and ownership problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Favorites and Related Data",
+          "dirName": "advanced/favorites-and-related-data",
+          "type": "Content",
+          "skill": "Identify and fix favorites and related data problems",
+          "learningObjective": "Identify and fix favorites and related data problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Errors and Validation",
+          "dirName": "advanced/errors-and-validation",
+          "type": "Content",
+          "skill": "Identify and fix errors and validation problems",
+          "learningObjective": "Identify and fix errors and validation problems.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Ask for Help",
+          "dirName": "asking-for-help",
+          "type": "Content",
+          "skill": "Share a focused debugging report",
+          "learningObjective": "Share a focused debugging report.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "References",
+          "dirName": "references",
+          "type": "Content",
+          "skill": "Find official documentation",
+          "learningObjective": "Find official documentation.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    }
+  ]
+}
