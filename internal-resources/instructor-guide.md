@@ -11,6 +11,16 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
                 {
+          "friendlyName": "Find the Cause",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Read errors and locate their source",
+          "learningObjective": "Read errors and locate their source.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+                {
           "friendlyName": "Common Errors",
           "dirName": "regular",
           "type": "Content",

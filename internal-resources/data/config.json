@@ -20,16 +20,6 @@
       "logoUrl": "",
       "microlessons": [
         {
-          "friendlyName": "Find the Cause",
-          "dirName": "concepts",
-          "type": "Content",
-          "skill": "Read errors and locate their source",
-          "learningObjective": "Read errors and locate their source.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
           "friendlyName": "Starting the Server",
           "dirName": "starting-the-server",
           "type": "Content",
@@ -75,16 +65,6 @@
           "type": "Content",
           "skill": "Identify and fix saving and responses problems",
           "learningObjective": "Identify and fix saving and responses problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "References",
-          "dirName": "references",
-          "type": "Content",
-          "skill": "Find official documentation",
-          "learningObjective": "Find official documentation.",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 0
@@ -119,16 +99,6 @@
       "logoUrl": "",
       "microlessons": [
         {
-          "friendlyName": "Find the Cause",
-          "dirName": "concepts",
-          "type": "Content",
-          "skill": "Read errors and locate their source",
-          "learningObjective": "Read errors and locate their source.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
           "friendlyName": "Starting the Server",
           "dirName": "starting-the-server",
           "type": "Content",
@@ -174,17 +144,6 @@
           "type": "Content",
           "skill": "Identify and fix saving and responses problems",
           "learningObjective": "Identify and fix saving and responses problems.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-
-        {
-          "friendlyName": "References",
-          "dirName": "references",
-          "type": "Content",
-          "skill": "Find official documentation",
-          "learningObjective": "Find official documentation.",
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 0

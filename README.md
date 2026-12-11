@@ -7,6 +7,8 @@
 
 A quick reference for common MongoDB, Express, Node and EJS problems. Find the error or symptom, check the likely cause, make one small fix, and confirm it worked.
 
+Check the menu for a list of errors.
+
 <!-- ## Start here
 
 1. Read the first relevant error in your terminal or browser.
